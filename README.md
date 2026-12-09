@@ -1,29 +1,78 @@
-# Astrona · 测试版发布
+# Astrona
 
-Windows 桌面音乐播放器，聚合 Plex / Audiobookshelf / Subsonic / Navidrome / 网易云 / 哔哩哔哩 / 本地文件。
+> **MUSIC & UNIVERSE** · 聆听宇宙的回响
 
-这个仓库**只存放安装包**，源码在私有仓库里。
+面向 Windows 的桌面音乐与有声书播放器。Plex、Subsonic / Navidrome、Audiobookshelf、哔哩哔哩、LX 音源与本地文件，可以进同一个播放队列。
+
+---
 
 ## 下载
 
-- 最新版：https://github.com/Solarisky07/Astrona-Releases/releases/latest
-- 直接下载 0.2.6：https://github.com/Solarisky07/Astrona-Releases/releases/download/v0.2.6/Astrona-0.2.6-Setup.exe
+| 版本 | 安装包 | 大小 | SHA-256（前 16 位） |
+| --- | --- | --- | --- |
+| **0.2.6**（最新） | [Astrona-0.2.6-Setup.exe](../../releases/download/v0.2.6/Astrona-0.2.6-Setup.exe) | 120.6 MB | `BC88365F57AAE736` |
 
-## 当前版本：0.2.6
+所有历史版本见 [Releases](../../releases)。
 
-- 哔哩详情页可从任意入口反查视频所在收藏夹，先列「这个收藏夹里的其它视频」，再列「更多来自 UP 主」
-- 界面文案里不再出现「B站」，统一为「哔哩哔哩」（侧边栏保留「哔哩」）
-- 歌单可跨歌单拖拽排序，歌单内排序收进「调整顺序」；导入链接支持酷狗；导出支持 M3U / CSV / 文本清单 / 主流链接清单 / JSON
-- 哔哩收藏夹翻页滚到底不重复、不乱跳
+**系统要求**：Windows 10 1809 及以上，x64。安装到 `Program Files`，需要管理员权限。
 
-历史版本可在右侧 Releases 里查看。
+### 安装提示
 
-## 安装提示
+安装包暂未配置代码签名。首次运行时 Windows SmartScreen 会提示「Windows 已保护你的电脑」，点 **更多信息 → 仍要运行** 即可，发布者为「银河探长」。
 
-安装包未做代码签名，Windows SmartScreen 会提示"未知发布者"，点「更多信息」→「仍要运行」即可。需要管理员权限，支持 Windows 10 1809 以上 / x64。
+### 校验下载完整性
 
-0.2.6 SHA-256：`BC88365F57AAE736D288C082F9E2E1C671EEE39CD6EE3E13A142CC709FFBFF65`
+```powershell
+Get-FileHash .\Astrona-0.2.6-Setup.exe -Algorithm SHA256
+
+# 期望值
+# BC88365F57AAE736D288C082F9E2E1C671EEE39CD6EE3E13A142CC709FFBFF65
+```
+
+---
+
+## 能做什么
+
+**一个队列，五类音源**
+
+- **Plex**：接自己的媒体服务器，播放私有音乐库里的专辑与无损音频
+- **Subsonic**：兼容标准 Subsonic / OpenSubsonic，含极空间 NAS 的极音乐库
+- **Audiobookshelf**：同步书库、章节与云端播放进度，当有声书听
+- **哔哩哔哩**：视频、收藏夹、分集视频都可以当音频 / 有声书章节播放，支持扫码登录与 Cookie 导入
+- **LX 音源**：兼容 LX Music v2 自定义源脚本（`.js` / `.json` 合集 / 在线链接 / 粘贴代码）
+- **本地文件**：扫描目录、读标签、拖拽导入
+
+**播放与界面**
+
+- 白色画布 + 细边框的克制桌面音乐库，另附深色毛玻璃主题；九套配色、八色强调色
+- 全屏「现在就听」、动态封面、桌面歌词、迷你播放器、睡眠定时、同步歌词与偏移
+- 播放队列与断点续播、收藏、播放历史、可拖动排序的自建歌单
+- 10 段均衡器与音量均衡、离线下载队列、系统托盘与全局媒体键
+- 「回响」听歌统计，以及支持专注 / 冥想 / 呼吸 / 睡眠的「静心」空间
+
+**数据**
+
+- 本地 SQLite 为主存储，JSON 兜底备份
+- 设置、歌单、收藏、统计可经本地文件或 WebDAV 同步
+- 兼容旧版「宇宙音乐」（OpAmpHarmony）与「澄听」的备份文件
+
+> Astrona 本身不提供任何音频内容。Plex / Audiobookshelf 需自备服务器；哔哩哔哩与在线音乐平台的内容版权归各平台所有；LX 音源由使用者自行导入并对其来源负责。
+
+---
+
+## 更新日志
+
+每个版本的改动写在对应的 [Release](../../releases) 里，安装包与校验值一并附上。
 
 ## 反馈
 
-请带上平台、操作步骤和 `%APPDATA%\Astrona\logs` 里对应的日志。
+在 [Issues](../../issues) 提交，请带上：
+
+- Windows 版本与 Astrona 版本（设置 → 关于）
+- 复现步骤，以及涉及的功能与音源类型
+- `%APPDATA%\Astrona\logs` 里对应的日志片段
+
+## 链接
+
+- 版本下载与更新日志：[Releases](../../releases)
+- 问题反馈：[Issues](../../issues)
