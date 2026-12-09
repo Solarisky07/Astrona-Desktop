@@ -1,5 +1,7 @@
 # Astrona
 
+![Astrona · MUSIC & UNIVERSE](Astrona-poster.png)
+
 > **MUSIC & UNIVERSE** · 聆听宇宙的回响
 
 面向 Windows 的桌面音乐与有声书播放器。Plex、Subsonic / Navidrome、Audiobookshelf、哔哩哔哩、LX 音源与本地文件，可以进同一个播放队列。
@@ -10,7 +12,7 @@
 
 | 版本 | 安装包 | 大小 | SHA-256（前 16 位） |
 | --- | --- | --- | --- |
-| **0.2.6**（最新） | [Astrona-0.2.6-Setup.exe](../../releases/download/v0.2.6/Astrona-0.2.6-Setup.exe) | 120.6 MB | `BC88365F57AAE736` |
+| **0.3.0**（最新） | [Astrona-0.3.0-Setup.exe](../../releases/download/v0.3.0/Astrona-0.3.0-Setup.exe) | 120.6 MB | `7D91D531A7E66EBB` |
 
 所有历史版本见 [Releases](../../releases)。
 
@@ -23,10 +25,9 @@
 ### 校验下载完整性
 
 ```powershell
-Get-FileHash .\Astrona-0.2.6-Setup.exe -Algorithm SHA256
-
+Get-FileHash .\Astrona-0.3.0-Setup.exe -Algorithm SHA256
 # 期望值
-# BC88365F57AAE736D288C082F9E2E1C671EEE39CD6EE3E13A142CC709FFBFF65
+# 7D91D531A7E66EBB8F8C480569B60D4D8ACBF4DB917E79C9F281CDDBB5A7DEBC
 ```
 
 ---
@@ -53,7 +54,7 @@ Get-FileHash .\Astrona-0.2.6-Setup.exe -Algorithm SHA256
 **数据**
 
 - 本地 SQLite 为主存储，JSON 兜底备份
-- 设置、歌单、收藏、统计可经本地文件或 WebDAV 同步
+- 设置、歌单、收藏、统计可经本地文件或 WebDAV 同步，备份文件名统一 `Astrona.json`
 - 兼容旧版「宇宙音乐」（OpAmpHarmony）与「澄听」的备份文件
 
 > Astrona 本身不提供任何音频内容。Plex / Audiobookshelf 需自备服务器；哔哩哔哩与在线音乐平台的内容版权归各平台所有；LX 音源由使用者自行导入并对其来源负责。
