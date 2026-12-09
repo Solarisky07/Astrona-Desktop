@@ -12,7 +12,7 @@
 
 | 版本 | 安装包 | 大小 | SHA-256（前 16 位） |
 | --- | --- | --- | --- |
-| **0.3.0**（最新） | [Astrona-0.3.0-Setup.exe](../../releases/download/v0.3.0/Astrona-0.3.0-Setup.exe) | 120.6 MB | `7D91D531A7E66EBB` |
+| **0.3.0**（最新） | [Astrona-0.3.0-Setup.exe](../../releases/download/v0.3.0/Astrona-0.3.0-Setup.exe) | 120.6 MB | `124F89371DABB823` |
 
 所有历史版本见 [Releases](../../releases)。
 
@@ -27,7 +27,7 @@
 ```powershell
 Get-FileHash .\Astrona-0.3.0-Setup.exe -Algorithm SHA256
 # 期望值
-# 7D91D531A7E66EBB8F8C480569B60D4D8ACBF4DB917E79C9F281CDDBB5A7DEBC
+# 124F89371DABB8238F8C480569B60D4D8ACBF4DB917E79C9F281CDDBB5A7DEBC
 ```
 
 ---
