@@ -1,18 +1,16 @@
 {
-  "source_commit": "689e7de8050102e6aa87b32a4c8db1a5fa3378cb",
+  "source_commit": "5f2a3fef1fb066ecc73976af18974371db966c8a",
   "releases": [
     {
-      "tag": "v0.3.6",
-      "title": "Astrona Windows 0.3.6",
+      "tag": "android-v0.1.14",
+      "title": "Astrona Android 0.1.14",
       "files": [
-        "Astrona-0.3.6-Setup.exe",
-        "Astrona-0.3.6-Setup.exe.sha256",
-        "Astrona-0.3.6-win-x64-portable.zip",
-        "Astrona-0.3.6-win-x64-portable.zip.sha256"
+        "Astrona-0.1.14-android.apk",
+        "Astrona-0.1.14-android.apk.sha256"
       ],
-      "notes": "### 本轮更新\n- 静心暂停、继续与停止统一样式、颜色和宽度；沉浸全屏顶部显示时间，底部弱化控制，突出背景。\n- 修复 WebDAV 浏览目录错误拼接路径引起的 404；目录导航不改写服务器地址，支持返回上一级及尾斜杠兼容。\n- 保持 Windows 音乐页原有结构，Android 新音乐入口仅在手机端启用。\n- 119 项回归测试通过，CI 验证了打包后的 Windows EXE 正常启动。\n- 提供 Windows x64 免安装便携 ZIP：完整解压后运行 Astrona.exe，不包含个人数据。",
-      "archive_url": "https://sdmntprwestus3.oaiusercontent.com/files/00000000-e95c-81fd-80a6-d52f475fdf39/raw?se=2026-12-11T16%3A12%3A53Z&sp=r&sv=2026-06-06&sr=b&scid=276e358f-808a-49d1-89e7-68a6ee41e587&skoid=fadb8e47-d3c7-4c79-a9c3-970d9af3b213&sktid=a48cca56-e6da-484e-a814-9c849652bcb3&skt=2026-12-11T01%3A18%3A22Z&ske=2026-12-12T01%3A18%3A22Z&sks=b&skv=2026-06-06&sig=X48FeYo/bJA3cO4wwFiSG8EOgQFM9unnyL7F5a%2BKgKA%3D",
-      "archive_sha256": "09c257522a6bfc120bea70ae4d1a75b2c562ac000563476015ba3e4be6760d66"
+      "notes": "### 本轮更新\n- 歌单操作移到回响/歌单入口下方；按全部、自建、Plex、极音乐、本地切换。\n- 支持系统文件夹授权、递归导入本地歌曲、重复导入去重；原文件不变。\n- WebDAV 新增恢复路径、另存新备份、兼容旧文件名与 JSON 编码，处理异常网页响应，四个操作按钮统一。\n- 原生 Android MediaPlayer 优先，失败自动回退，设置中可切回兼容模式；旧版本及源码回滚分支保留。\n- 重做桌面小组件封面/信息、计时与快捷按钮，修复封面和点击状态问题；极音乐静心曲名仅显示层隐藏文件编号。\n- 122 项回归测试、移动端渲染及 APK 签名构建通过；仍需真实设备验证原生音频、系统目录授权和各桌面启动器。",
+      "archive_url": "https://sdmntprwestus3.oaiusercontent.com/files/00000000-b1ec-81fd-a066-635d1a95dafc/raw?se=2026-12-11T16%3A58%3A57Z&sp=r&sv=2026-06-06&sr=b&scid=2607f5f7-5ffc-4ee7-9101-9fedd4138cfd&skoid=fadb8e47-d3c7-4c79-a9c3-970d9af3b213&sktid=a48cca56-e6da-484e-a814-9c849652bcb3&skt=2026-12-11T01%3A50%3A19Z&ske=2026-12-12T01%3A50%3A19Z&sks=b&skv=2026-06-06&sig=/TyE69eQbYMXNeXUJ5w6iYoJ5NKkIzDz0GB8H9pZ%2BLw%3D",
+      "archive_sha256": "2fe66f975f123e9a37d373dbb8a6a2a4b9edc9ef91827a707d207c75a37a7e62"
     }
   ]
 }
