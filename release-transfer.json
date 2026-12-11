@@ -2,15 +2,17 @@
   "source_commit": "689e7de8050102e6aa87b32a4c8db1a5fa3378cb",
   "releases": [
     {
-      "tag": "android-v0.1.13",
-      "title": "Astrona Android 0.1.13",
+      "tag": "v0.3.6",
+      "title": "Astrona Windows 0.3.6",
       "files": [
-        "Astrona-0.1.13-android.apk",
-        "Astrona-0.1.13-android.apk.sha256"
+        "Astrona-0.3.6-Setup.exe",
+        "Astrona-0.3.6-Setup.exe.sha256",
+        "Astrona-0.3.6-win-x64-portable.zip",
+        "Astrona-0.3.6-win-x64-portable.zip.sha256"
       ],
-      "notes": "### 本轮更新\n- 静心暂停/继续/停止等宽同色，全屏顶部计时、底部半透明控制，突出背景。\n- 音乐页独立「回响」和「歌单」入口，记住上次选择。\n- 迷你播放器和全屏播放按钮保持标准圆形。\n- 修复 WebDAV 浏览错误拼接路径导致的 404，支持返回上一级、尾斜杠兼容及特殊字符路径。\n- 通过 119 项回归、移动视口与真实 PCM 播放/暂停/继续测试。沿用既有 APK 签名；真实在线音源仍需实际账号验收。",
-      "archive_url": "https://sdmntprwestus3x01.oaiusercontent.com/files/00000000-7468-82a7-ada7-e217288deee7/raw?se=2026-12-11T16%3A09%3A42Z&sp=r&sv=2026-06-06&sr=b&scid=276e358f-808a-49d1-89e7-68a6ee41e587&skoid=fadb8e47-d3c7-4c79-a9c3-970d9af3b213&sktid=a48cca56-e6da-484e-a814-9c849652bcb3&skt=2026-12-11T01%3A27%3A51Z&ske=2026-12-12T01%3A27%3A51Z&sks=b&skv=2026-06-06&sig=FrmRXmRzDF9vYd4TDVWNVYPX2VBIH4Rxuh4oMFl/3/U%3D",
-      "archive_sha256": "db485154adf593721cbb8e7661145e6c49f3f8fb099ba404b7ebdec439fd1f62"
+      "notes": "### 本轮更新\n- 静心暂停、继续与停止统一样式、颜色和宽度；沉浸全屏顶部显示时间，底部弱化控制，突出背景。\n- 修复 WebDAV 浏览目录错误拼接路径引起的 404；目录导航不改写服务器地址，支持返回上一级及尾斜杠兼容。\n- 保持 Windows 音乐页原有结构，Android 新音乐入口仅在手机端启用。\n- 119 项回归测试通过，CI 验证了打包后的 Windows EXE 正常启动。\n- 提供 Windows x64 免安装便携 ZIP：完整解压后运行 Astrona.exe，不包含个人数据。",
+      "archive_url": "https://sdmntprwestus3.oaiusercontent.com/files/00000000-e95c-81fd-80a6-d52f475fdf39/raw?se=2026-12-11T16%3A12%3A53Z&sp=r&sv=2026-06-06&sr=b&scid=276e358f-808a-49d1-89e7-68a6ee41e587&skoid=fadb8e47-d3c7-4c79-a9c3-970d9af3b213&sktid=a48cca56-e6da-484e-a814-9c849652bcb3&skt=2026-12-11T01%3A18%3A22Z&ske=2026-12-12T01%3A18%3A22Z&sks=b&skv=2026-06-06&sig=X48FeYo/bJA3cO4wwFiSG8EOgQFM9unnyL7F5a%2BKgKA%3D",
+      "archive_sha256": "09c257522a6bfc120bea70ae4d1a75b2c562ac000563476015ba3e4be6760d66"
     }
   ]
 }
