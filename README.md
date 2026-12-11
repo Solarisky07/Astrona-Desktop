@@ -12,8 +12,11 @@
 
 | 平台 | 最新版本 | 安装包 | SHA-256（前 16 位） |
 | --- | --- | --- | --- |
-| **Windows (x64)** | **0.3.4** | [Astrona-0.3.4-Setup.exe](../../releases/download/v0.3.4/Astrona-0.3.4-Setup.exe) | `55D5940296CCCE88` |
+| **Windows (x64)** | **0.3.6** | [Astrona-0.3.6-Setup.exe](../../releases/download/v0.3.6/Astrona-0.3.6-Setup.exe) | `950CF7C013238A7B` |
+| **Windows (x64) 免安装** | **0.3.6** | [Astrona-0.3.6-win-x64-portable.zip](../../releases/download/v0.3.6/Astrona-0.3.6-win-x64-portable.zip) | `AE58098FCA909828` |
 | **Android** | **0.1.13** | [Astrona-0.1.13-android.apk](../../releases/download/android-v0.1.13/Astrona-0.1.13-android.apk) | `FE090A2863DBE78C` |
+
+Windows 免安装版请完整解压 ZIP 后运行 `Astrona.exe`，无需安装。
 
 所有历史版本见 [Releases](../../releases)。
 
@@ -23,9 +26,13 @@
 ### 校验下载完整性
 
 ```powershell
-# Windows 0.3.4
-Get-FileHash .\Astrona-0.3.4-Setup.exe -Algorithm SHA256
-# 期望值: 55d5940296ccce889a5d9f3d8111011141eb928af1313e297c49baeac8df9ee9
+# Windows 0.3.6
+Get-FileHash .\Astrona-0.3.6-Setup.exe -Algorithm SHA256
+# 期望值: 950cf7c013238a7b38c7036cf305bce8c509e8959c1dfc1f02f275902126543a
+
+# Windows 0.3.6 免安装 ZIP
+Get-FileHash .\Astrona-0.3.6-win-x64-portable.zip -Algorithm SHA256
+# 期望值: ae58098fca9098289397d6bfc645b27d30063501ccc9b2278c8e6cb2adf72bee
 
 # Android 0.1.13
 Get-FileHash .\Astrona-0.1.13-android.apk -Algorithm SHA256
