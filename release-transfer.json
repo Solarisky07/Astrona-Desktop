@@ -1,0 +1,27 @@
+{
+  "source_commit": "3817c1fe008925b4c09c8c9832109a5de9dbdcac",
+  "releases": [
+    {
+      "tag": "android-v0.1.7",
+      "title": "Astrona Android 0.1.7",
+      "files": [
+        "Astrona-0.1.7-android.apk",
+        "Astrona-0.1.7-android.apk.sha256"
+      ],
+      "notes": "Astrona Android 首次公开发行。\n\n- 优化手机和平板的安全区、文字布局、触控区域和播放控件。\n- 增加迷你播放器队列入口、全屏播放睡眠定时，完善 Android 返回键。\n- 隐藏桌面专属设置，修复桥接会话校验和 Android 检查更新。\n- 包含五种桌面小组件、歌单排序与跨端备份兼容。\n\nAndroid 7.0（API 24）及以上，versionCode 12。沿用内部测试版签名，可覆盖安装。GitHub Actions 原生编译和 APK 签名验证通过；尚未完成真机覆盖安装和后台播放验收。\n\n源码版本：3817c1fe008925b4c09c8c9832109a5de9dbdcac。",
+      "archive_url": "https://sdmntprwestus3x01.oaiusercontent.com/files/00000000-55bc-82a7-b2db-fbc7d02e4a05/raw?se=2026-12-11T08%3A44%3A55Z&sp=r&sv=2026-06-06&sr=b&scid=a672db44-c235-452e-8f0f-5c1118a0eea7&skoid=fadb8e47-d3c7-4c79-a9c3-970d9af3b213&sktid=a48cca56-e6da-484e-a814-9c849652bcb3&skt=2026-12-11T01%3A44%3A53Z&ske=2026-12-12T01%3A44%3A53Z&sks=b&skv=2026-06-06&sig=ivO5vl56u5c5QNvEbrc/23J4zXrHrhEZb2wnxr3z9ug%3D",
+      "archive_sha256": "541b409d60be01d5dbbb220797b34df306ee02107983e73c29633938057a59f5"
+    },
+    {
+      "tag": "v0.3.2",
+      "title": "Astrona Windows 0.3.2",
+      "files": [
+        "Astrona-0.3.2-Setup.exe",
+        "Astrona-0.3.2-Setup.exe.sha256"
+      ],
+      "notes": "Astrona Windows 0.3.2。\n\n- 歌单排序持久化，并保持备份中的顺序。\n- 完善敏感本地路径校验和凭据占位符保护。\n- 检查更新按 Windows 发行资产筛选，兼容 Windows / Android 独立版本线。\n- 更新发行仓库为 Astrona-Releases，并同步共享渲染层改进。\n\nWindows 10 1809 及以上，x64。安装器未配置商业代码签名，发布者显示为未知。118 项回归测试、类型检查、生产构建、smoke 与 NSIS 打包通过；尚未完成本机实际安装和播放验收。\n\n源码版本：3817c1fe008925b4c09c8c9832109a5de9dbdcac。",
+      "archive_url": "https://sdmntprwestus3.oaiusercontent.com/files/00000000-eab0-81fd-b01a-f921c713694a/raw?se=2026-12-11T08%3A45%3A05Z&sp=r&sv=2026-06-06&sr=b&scid=a672db44-c235-452e-8f0f-5c1118a0eea7&skoid=fadb8e47-d3c7-4c79-a9c3-970d9af3b213&sktid=a48cca56-e6da-484e-a814-9c849652bcb3&skt=2026-12-11T01%3A40%3A25Z&ske=2026-12-12T01%3A40%3A25Z&sks=b&skv=2026-06-06&sig=e48qGaUWkCMUIZfTVCb13rqgnkHMeFKKC5MSePJ1EiU%3D",
+      "archive_sha256": "8d4f7aa7cd18efc0c00b03d992737c6bcf4755a5243c81edb1faca7e5034605c"
+    }
+  ]
+}
