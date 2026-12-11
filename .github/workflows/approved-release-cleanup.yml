@@ -1,0 +1,38 @@
+name: Clean approved historical releases
+on:
+  push:
+    branches: [main]
+    paths: ['approved-release-cleanup.json']
+permissions:
+  contents: write
+jobs:
+  cleanup:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify replacements and remove approved old Windows versions
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 - <<'PY'
+          import json, pathlib, subprocess
+          repo = "Solarisky07/Astrona-Releases"
+          def gh(*args):
+              return subprocess.check_output(["gh", *args], text=True)
+          for tag, filename in [("v0.3.2","Astrona-0.3.2-Setup.exe"),("android-v0.1.7","Astrona-0.1.7-android.apk")]:
+              release = json.loads(gh("api", "repos/" + repo + "/releases/tags/" + tag))
+              assets = {asset["name"]: asset for asset in release["assets"]}
+              if release["draft"] or filename not in assets or filename + ".sha256" not in assets:
+                  raise RuntimeError("Replacement release is incomplete")
+              if assets[filename]["state"] != "uploaded":
+                  raise RuntimeError("Replacement asset is not uploaded")
+          approved = json.loads(pathlib.Path("approved-release-cleanup.json").read_text())["tags"]
+          allowed = ["v0.2.8","v0.2.7","v0.2.6","v0.2.2"]
+          if approved != allowed:
+              raise RuntimeError("Cleanup list differs from explicit user approval")
+          for tag in approved:
+              exists = subprocess.run(["gh","release","view",tag,"--repo",repo],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL)
+              if exists.returncode == 0:
+                  gh("release","delete",tag,"--repo",repo,"--yes","--cleanup-tag")
+                  print("Removed approved old release and tag:",tag,flush=True)
+          PY
