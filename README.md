@@ -13,7 +13,7 @@
 | 平台 | 最新版本 | 安装包 | SHA-256（前 16 位） |
 | --- | --- | --- | --- |
 | **Windows (x64)** | **0.3.4** | [Astrona-0.3.4-Setup.exe](../../releases/download/v0.3.4/Astrona-0.3.4-Setup.exe) | `55D5940296CCCE88` |
-| **Android** | **0.1.11** | [Astrona-0.1.11-android.apk](../../releases/download/android-v0.1.11/Astrona-0.1.11-android.apk) | `3CE530348FED3DFC` |
+| **Android** | **0.1.13** | [Astrona-0.1.13-android.apk](../../releases/download/android-v0.1.13/Astrona-0.1.13-android.apk) | `FE090A2863DBE78C` |
 
 所有历史版本见 [Releases](../../releases)。
 
@@ -27,9 +27,9 @@
 Get-FileHash .\Astrona-0.3.4-Setup.exe -Algorithm SHA256
 # 期望值: 55d5940296ccce889a5d9f3d8111011141eb928af1313e297c49baeac8df9ee9
 
-# Android 0.1.11
-Get-FileHash .\Astrona-0.1.11-android.apk -Algorithm SHA256
-# 期望值: 3ce530348fed3dfcea45e6e9c2d26bb432656c47fb7a67082563417af93cf5b9
+# Android 0.1.13
+Get-FileHash .\Astrona-0.1.13-android.apk -Algorithm SHA256
+# 期望值: fe090a2863dbe78ce21bb7ead9da8eb880c853a01b48cfc042c952e6c9efe418
 ```
 
 ---
