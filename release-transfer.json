@@ -2,15 +2,17 @@
   "source_commit": "5f2a3fef1fb066ecc73976af18974371db966c8a",
   "releases": [
     {
-      "tag": "android-v0.1.14",
-      "title": "Astrona Android 0.1.14",
+      "tag": "v0.3.7",
+      "title": "Astrona Windows 0.3.7",
       "files": [
-        "Astrona-0.1.14-android.apk",
-        "Astrona-0.1.14-android.apk.sha256"
+        "Astrona-0.3.7-Setup.exe",
+        "Astrona-0.3.7-Setup.exe.sha256",
+        "Astrona-0.3.7-win-x64-portable.zip",
+        "Astrona-0.3.7-win-x64-portable.zip.sha256"
       ],
-      "notes": "### 本轮更新\n- 歌单操作移到回响/歌单入口下方；按全部、自建、Plex、极音乐、本地切换。\n- 支持系统文件夹授权、递归导入本地歌曲、重复导入去重；原文件不变。\n- WebDAV 新增恢复路径、另存新备份、兼容旧文件名与 JSON 编码，处理异常网页响应，四个操作按钮统一。\n- 原生 Android MediaPlayer 优先，失败自动回退，设置中可切回兼容模式；旧版本及源码回滚分支保留。\n- 重做桌面小组件封面/信息、计时与快捷按钮，修复封面和点击状态问题；极音乐静心曲名仅显示层隐藏文件编号。\n- 122 项回归测试、移动端渲染及 APK 签名构建通过；仍需真实设备验证原生音频、系统目录授权和各桌面启动器。",
-      "archive_url": "https://sdmntprwestus3.oaiusercontent.com/files/00000000-b1ec-81fd-a066-635d1a95dafc/raw?se=2026-12-11T16%3A58%3A57Z&sp=r&sv=2026-06-06&sr=b&scid=2607f5f7-5ffc-4ee7-9101-9fedd4138cfd&skoid=fadb8e47-d3c7-4c79-a9c3-970d9af3b213&sktid=a48cca56-e6da-484e-a814-9c849652bcb3&skt=2026-12-11T01%3A50%3A19Z&ske=2026-12-12T01%3A50%3A19Z&sks=b&skv=2026-06-06&sig=/TyE69eQbYMXNeXUJ5w6iYoJ5NKkIzDz0GB8H9pZ%2BLw%3D",
-      "archive_sha256": "2fe66f975f123e9a37d373dbb8a6a2a4b9edc9ef91827a707d207c75a37a7e62"
+      "notes": "### 本轮更新\n- Windows 原生 mpv 播放内核优先，支持精确定位播放进度；失败时自动回退旧内核，设置中可切换兼容模式。需要 EQ、响度均衡、淡入淡出或指定输出设备时仍使用 WebAudio。\n- WebDAV 新增独立恢复路径、另存新备份、旧文件名与 JSON 编码兼容，避免把异常网页响应当作备份；四个操作按钮统一。\n- 极音乐静心曲名仅在显示时清理编号，不改变曲目 ID 或源文件名。\n- 保留旧版本和源码回滚分支；122 项回归测试、移动端模拟、mpv 原生解码 / IPC、安装包与便携版启动测试通过。\n- 提供 Windows x64 安装包及免安装 ZIP；完整解压后运行 Astrona.exe。真实第三方服务仍需用户账号验证。",
+      "archive_url": "https://sdmntprwestus3x01.oaiusercontent.com/files/00000000-fac0-82a7-87f0-9bb7c6a40a3e/raw?se=2026-12-12T00%3A29%3A24Z&sp=r&sv=2026-06-06&sr=b&scid=b206ac69-c8f9-4e65-a8c6-4ad4f27e3ae4&skoid=fadb8e47-d3c7-4c79-a9c3-970d9af3b213&sktid=a48cca56-e6da-484e-a814-9c849652bcb3&skt=2026-12-11T23%3A26%3A23Z&ske=2026-12-12T23%3A26%3A23Z&sks=b&skv=2026-06-06&sig=a5nlA3L51rbBsMvErFF7TwYLaduCsolDJlO9fdozsUU%3D",
+      "archive_sha256": "65371b6987cd9995e57b957f1f3484995f5134830703211d61db5bad508acf16"
     }
   ]
 }
