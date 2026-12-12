@@ -12,9 +12,9 @@
 
 | 平台 | 最新版本 | 安装包 | SHA-256（前 16 位） |
 | --- | --- | --- | --- |
-| **Windows (x64)** | **0.3.7** | [Astrona-0.3.7-Setup.exe](../../releases/download/v0.3.7/Astrona-0.3.7-Setup.exe) | `97ABD361776E6040` |
-| **Windows (x64) 免安装** | **0.3.7** | [Astrona-0.3.7-win-x64-portable.zip](../../releases/download/v0.3.7/Astrona-0.3.7-win-x64-portable.zip) | `0A14C1E3BDD781C7` |
-| **Android** | **0.1.14** | [Astrona-0.1.14-android.apk](../../releases/download/android-v0.1.14/Astrona-0.1.14-android.apk) | `FABFEEDF711B808D` |
+| **Windows (x64)** | **0.4.0** | [Astrona-0.4.0-Setup.exe](../../releases/download/v0.4.0/Astrona-0.4.0-Setup.exe) | `2FF2724D2AF6AAD8` |
+| **Windows (x64) 免安装** | **0.4.0** | [Astrona-0.4.0-win-x64-portable.zip](../../releases/download/v0.4.0/Astrona-0.4.0-win-x64-portable.zip) | `927C579B6A104989` |
+| **Android** | **0.2.0** | [Astrona-0.2.0-android.apk](../../releases/download/android-v0.2.0/Astrona-0.2.0-android.apk) | `7EC8B2C9CA78966A` |
 
 Windows 免安装版请完整解压 ZIP 后运行 `Astrona.exe`，无需安装。
 
@@ -26,17 +26,17 @@ Windows 免安装版请完整解压 ZIP 后运行 `Astrona.exe`，无需安装�
 ### 校验下载完整性
 
 ```powershell
-# Windows 0.3.7
-Get-FileHash .\Astrona-0.3.7-Setup.exe -Algorithm SHA256
-# 期望值: 97abd361776e6040af0b9f3b3de31889af21e6682a75b20d4bd857bb3266a466
+# Windows 0.4.0
+Get-FileHash .\Astrona-0.4.0-Setup.exe -Algorithm SHA256
+# 期望值: 2ff2724d2af6aad82139f23c1c371b7e1a35d135a3109b62fcb47decf03d34eb
 
-# Windows 0.3.7 免安装 ZIP
-Get-FileHash .\Astrona-0.3.7-win-x64-portable.zip -Algorithm SHA256
-# 期望值: 0a14c1e3bdd781c7d25e4a3a662d5a4d7e64fdc1e75dd7f15081b41e9d5bdf4e
+# Windows 0.4.0 免安装 ZIP
+Get-FileHash .\Astrona-0.4.0-win-x64-portable.zip -Algorithm SHA256
+# 期望值: 927c579b6a1049894f7f66ba007ca7b6cd39771ae94370d479c2f6e0b52f8a0b
 
-# Android 0.1.14
-Get-FileHash .\Astrona-0.1.14-android.apk -Algorithm SHA256
-# 期望值: fabfeedf711b808d1389759d8202d8627d3cfa32fc53c340fc77b15b3d1027e7
+# Android 0.2.0
+Get-FileHash .\Astrona-0.2.0-android.apk -Algorithm SHA256
+# 期望值: 7ec8b2c9ca78966ac64d995f541ff3d2b05e4b6914dace87fa7f080ca8db2b47
 ```
 
 ---
