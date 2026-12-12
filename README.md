@@ -12,9 +12,9 @@
 
 | 平台 | 最新版本 | 安装包 | SHA-256（前 16 位） |
 | --- | --- | --- | --- |
-| **Windows (x64)** | **0.3.6** | [Astrona-0.3.6-Setup.exe](../../releases/download/v0.3.6/Astrona-0.3.6-Setup.exe) | `950CF7C013238A7B` |
-| **Windows (x64) 免安装** | **0.3.6** | [Astrona-0.3.6-win-x64-portable.zip](../../releases/download/v0.3.6/Astrona-0.3.6-win-x64-portable.zip) | `AE58098FCA909828` |
-| **Android** | **0.1.13** | [Astrona-0.1.13-android.apk](../../releases/download/android-v0.1.13/Astrona-0.1.13-android.apk) | `FE090A2863DBE78C` |
+| **Windows (x64)** | **0.3.7** | [Astrona-0.3.7-Setup.exe](../../releases/download/v0.3.7/Astrona-0.3.7-Setup.exe) | `97ABD361776E6040` |
+| **Windows (x64) 免安装** | **0.3.7** | [Astrona-0.3.7-win-x64-portable.zip](../../releases/download/v0.3.7/Astrona-0.3.7-win-x64-portable.zip) | `0A14C1E3BDD781C7` |
+| **Android** | **0.1.14** | [Astrona-0.1.14-android.apk](../../releases/download/android-v0.1.14/Astrona-0.1.14-android.apk) | `FABFEEDF711B808D` |
 
 Windows 免安装版请完整解压 ZIP 后运行 `Astrona.exe`，无需安装。
 
@@ -26,17 +26,17 @@ Windows 免安装版请完整解压 ZIP 后运行 `Astrona.exe`，无需安装�
 ### 校验下载完整性
 
 ```powershell
-# Windows 0.3.6
-Get-FileHash .\Astrona-0.3.6-Setup.exe -Algorithm SHA256
-# 期望值: 950cf7c013238a7b38c7036cf305bce8c509e8959c1dfc1f02f275902126543a
+# Windows 0.3.7
+Get-FileHash .\Astrona-0.3.7-Setup.exe -Algorithm SHA256
+# 期望值: 97abd361776e6040af0b9f3b3de31889af21e6682a75b20d4bd857bb3266a466
 
-# Windows 0.3.6 免安装 ZIP
-Get-FileHash .\Astrona-0.3.6-win-x64-portable.zip -Algorithm SHA256
-# 期望值: ae58098fca9098289397d6bfc645b27d30063501ccc9b2278c8e6cb2adf72bee
+# Windows 0.3.7 免安装 ZIP
+Get-FileHash .\Astrona-0.3.7-win-x64-portable.zip -Algorithm SHA256
+# 期望值: 0a14c1e3bdd781c7d25e4a3a662d5a4d7e64fdc1e75dd7f15081b41e9d5bdf4e
 
-# Android 0.1.13
-Get-FileHash .\Astrona-0.1.13-android.apk -Algorithm SHA256
-# 期望值: fe090a2863dbe78ce21bb7ead9da8eb880c853a01b48cfc042c952e6c9efe418
+# Android 0.1.14
+Get-FileHash .\Astrona-0.1.14-android.apk -Algorithm SHA256
+# 期望值: fabfeedf711b808d1389759d8202d8627d3cfa32fc53c340fc77b15b3d1027e7
 ```
 
 ---
