@@ -14,7 +14,7 @@
 | --- | --- | --- | --- |
 | **Windows (x64)** | **0.4.1** | [Astrona-0.4.1-Setup.exe](../../releases/download/v0.4.1/Astrona-0.4.1-Setup.exe) | `1EF23D240A1E5316` |
 | **Windows (x64) 免安装** | **0.4.1** | [Astrona-0.4.1-win-x64-portable.zip](../../releases/download/v0.4.1/Astrona-0.4.1-win-x64-portable.zip) | `14D07FEC7FC9C57E` |
-| **Android** | **0.2.1** | [Astrona-0.2.1-android.apk](../../releases/download/android-v0.2.1/Astrona-0.2.1-android.apk) | `AECADB2284634076` |
+| **Android** | **0.2.2** | [Astrona-0.2.2-android.apk](../../releases/download/android-v0.2.2/Astrona-0.2.2-android.apk) | `C348ACF1040F5C4E` |
 
 Windows 免安装版请完整解压 ZIP 后运行 `Astrona.exe`，无需安装。
 
