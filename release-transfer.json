@@ -1,18 +1,18 @@
 {
-  "source_commit": "5f2a3fef1fb066ecc73976af18974371db966c8a",
-  "releases": [
-    {
-      "tag": "v0.3.7",
-      "title": "Astrona Windows 0.3.7",
-      "files": [
-        "Astrona-0.3.7-Setup.exe",
-        "Astrona-0.3.7-Setup.exe.sha256",
-        "Astrona-0.3.7-win-x64-portable.zip",
-        "Astrona-0.3.7-win-x64-portable.zip.sha256"
-      ],
-      "notes": "### 本轮更新\n- Windows 原生 mpv 播放内核优先，支持精确定位播放进度；失败时自动回退旧内核，设置中可切换兼容模式。需要 EQ、响度均衡、淡入淡出或指定输出设备时仍使用 WebAudio。\n- WebDAV 新增独立恢复路径、另存新备份、旧文件名与 JSON 编码兼容，避免把异常网页响应当作备份；四个操作按钮统一。\n- 极音乐静心曲名仅在显示时清理编号，不改变曲目 ID 或源文件名。\n- 保留旧版本和源码回滚分支；122 项回归测试、移动端模拟、mpv 原生解码 / IPC、安装包与便携版启动测试通过。\n- 提供 Windows x64 安装包及免安装 ZIP；完整解压后运行 Astrona.exe。真实第三方服务仍需用户账号验证。",
-      "archive_url": "https://sdmntprwestus3x01.oaiusercontent.com/files/00000000-fac0-82a7-87f0-9bb7c6a40a3e/raw?se=2026-12-12T00%3A29%3A24Z&sp=r&sv=2026-06-06&sr=b&scid=b206ac69-c8f9-4e65-a8c6-4ad4f27e3ae4&skoid=fadb8e47-d3c7-4c79-a9c3-970d9af3b213&sktid=a48cca56-e6da-484e-a814-9c849652bcb3&skt=2026-12-11T23%3A26%3A23Z&ske=2026-12-12T23%3A26%3A23Z&sks=b&skv=2026-06-06&sig=a5nlA3L51rbBsMvErFF7TwYLaduCsolDJlO9fdozsUU%3D",
-      "archive_sha256": "65371b6987cd9995e57b957f1f3484995f5134830703211d61db5bad508acf16"
-    }
-  ]
+    "source_commit":  "838f95f8026d9b2b12248cf82bf4dcf3df7b5b90",
+    "releases":  [
+                     {
+                         "tag":  "v0.4.0",
+                         "title":  "Astrona Windows 0.4.0",
+                         "files":  [
+                                       "Astrona-0.4.0-Setup.exe",
+                                       "Astrona-0.4.0-Setup.exe.sha256",
+                                       "Astrona-0.4.0-win-x64-portable.zip",
+                                       "Astrona-0.4.0-win-x64-portable.zip.sha256"
+                                   ],
+                         "notes":  "### 本轮更新（Windows 0.4.0）\n- 原生 mpv 播放内核升级为**常驻单进程复用**（`loadfile ... replace`），大幅降低切歌延迟，空闲 5 分钟自动回收，异常退出自动重建。\n- 通过 FFmpeg `lavfi` 实时音频滤镜在 mpv 内直接支持 **10 段均衡器与动态响度均衡（`dynaudnorm`）**，开启 EQ 与响度均衡不再被迫回退 WebAudio；淡入淡出与指定输出设备仍保留兼容回退。\n- 补充启动日志探针与子进程异常退出留痕，便于排查启动与显卡/渲染进程问题。\n- 124 项回归测试、移动端模拟、mpv 常驻复用与实时 DSP 滤镜 IPC 测试、安装包与便携版 `--smoke-boot` 验证通过。\n- 提供 Windows x64 安装包及免安装 ZIP；完整解压后运行 `Astrona.exe`。",
+                         "archive_url":  "https://productionresultssa2.blob.core.windows.net/actions-results/96afecc4-d35f-8206-b285-5d6f3c7e76e0/workflow-job-run-afb112d8-308c-52d1-bc29-7dbcccf551ce/artifacts/fc19e54fedd5374e1e727df8dbf49a7981ca024ad8c1a3f5e97054da87ebaee1.zip?rscd=attachment%3B+filename%3D%22Astrona-Windows-release-candidate.zip%22\u0026rsct=application%2Fzip\u0026se=2026-12-12T06%3A29%3A35Z\u0026sig=ecuYRf%2BEp5194EhMPn9DGsG6t3%2FTLyZMKTZh4AcxU48%3D\u0026ske=2026-12-12T09%3A33%3A31Z\u0026skoid=ca7593d4-ee42-46cd-af88-8b886a2f84eb\u0026sks=b\u0026skt=2026-12-12T05%3A33%3A31Z\u0026sktid=398a6654-997b-47e9-b12b-9515b896b4de\u0026skv=2025-11-05\u0026sp=r\u0026spr=https\u0026sr=b\u0026st=2026-12-12T06%3A19%3A30Z\u0026sv=2025-11-05",
+                         "archive_sha256":  "1247d42d6bee4e9bdc1e610ed5cd02d59724cf441031a8e896021e4a91c7f4ab"
+                     }
+                 ]
 }
