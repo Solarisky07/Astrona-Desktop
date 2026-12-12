@@ -1,5 +1,5 @@
 {
-  "source_commit": "f741c8d45587fce7e8fd9bd7f2933b59ee94a53c",
+  "source_commit": "df2a8d91010d878b7bbccd219d9739ab2a99d832",
   "releases": [
     {
       "tag": "android-v0.2.1",
@@ -9,8 +9,8 @@
         "Astrona-0.2.1-android.apk.sha256"
       ],
       "notes": "### 本轮更新（Android 0.2.1）\n- **首页与回响页全新视觉适配**：参考截图重构首页编辑式卡片（「猜你喜欢」换一批、精选专辑、排行榜、新近添加）与回响页（顶部时长统计、3D 焦点领奖台、活跃时段、听歌日历与多样性指标）。\n- **静心升级**：停止按钮改为 1.1 秒长按防误触；移除「练习」多余层级；播放期间持续锁定单曲循环；静心记录升级为潮汐式节律视图（连续打卡、圆环日目标、周/月/年分布）。\n- **搜索与音乐页优化**：搜索标签改为横向滑槽，重排顺序（音源第二、哔哩哔哩置后），缩小 Plex 曲库封面占比；缩小回响/歌单切换标签；下方迷你播放栏新增一键隐藏/悬浮恢复功能。\n- **听书、哔哩与个人资料**：听书与哔哩哔哩支持加入「我喜欢」（并在我喜欢页按分类筛选）；优化 Audiobookshelf 书库缓存与章节分批渲染以消除卡顿；编辑个人资料直接调用系统相册并支持触控裁切、移除删除按钮，从首页进入返回主页。\n- **设置与同步修复**：新增本地个人播放数据只读 API 出口；下载目录支持选择本机 SAF 文件夹并新增下载音质与更多在线音质档位；发现新版本支持直接更新；移除「系统-本地数据」；全局将「极音乐」统一命名为 Subsonic；修复 WebDAV 压缩/编码解析报错。\n- **桌面小组件 UI 升级**：参考潮汐与黑胶风格重排播放器、番茄钟、日帖与声音场景 4 个桌面小组件布局。",
-      "archive_url": "https://productionresultssa3.blob.core.windows.net/actions-results/e714ebdf-f997-8b26-8217-2a0dcda2e1a3/workflow-job-run-e9c3f047-8e27-5017-b78d-7b836118a88e/artifacts/51f7b1a083cafed63d8c93d4e223bcd88803893f2a1dcf929b7fe3533b5a070e.zip?rscd=attachment%3B+filename%3D%22Astrona-Android-release-candidate.zip%22&rsct=application%2Fzip&se=2026-12-12T08%3A05%3A42Z&sig=lhLIGflPalyyb3EoaeadSSGwy8F6QmTnL5Vm1sP5JLg%3D&ske=2026-12-12T09%3A31%3A12Z&skoid=ca7593d4-ee42-46cd-af88-8b886a2f84eb&sks=b&skt=2026-12-12T05%3A31%3A12Z&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skv=2025-11-05&sp=r&spr=https&sr=b&st=2026-12-12T07%3A55%3A37Z&sv=2025-11-05",
-      "archive_sha256": "4a1032485eb21a9274a4cbba93b4147e7467505310f744fa2232fcf78dbaca5e"
+      "archive_url": "https://productionresultssa32.blob.core.windows.net/actions-results/987bd5c7-851d-869f-966d-483d27a26fc1/workflow-job-run-624efd10-7c65-55b5-a737-d988195a38fc/artifacts/51f7b1a083cafed63d8c93d4e223bcd88803893f2a1dcf929b7fe3533b5a070e.zip?rscd=attachment%3B+filename%3D%22Astrona-Android-release-candidate.zip%22&rsct=application%2Fzip&se=2026-12-12T08%3A17%3A29Z&sig=dxuYIGHC7ygz5UUbZMgK4wiY6KEzE6hkR1lRLBIhx34%3D&ske=2026-12-12T09%3A43%3A14Z&skoid=ca7593d4-ee42-46cd-af88-8b886a2f84eb&sks=b&skt=2026-12-12T05%3A43%3A14Z&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skv=2025-11-05&sp=r&spr=https&sr=b&st=2026-12-12T08%3A07%3A24Z&sv=2025-11-05",
+      "archive_sha256": "1ac305cf8d6f0f0c06212d65bfcef5e9d831d63e42a1f27757f0c9955c232ffb"
     },
     {
       "tag": "v0.4.1",
@@ -22,7 +22,7 @@
         "Astrona-0.4.1-win-x64-portable.zip.sha256"
       ],
       "notes": "### 本轮更新（Windows 0.4.1）\n- **首页与回响页适配升级**：重构首页编辑式布局（新增「猜你喜欢」换一批、精选专辑、排行榜、新近添加）与回响页（顶部时长总览、3D 焦点领奖台、24 小时活跃时段、听歌日历与多样性卡片）。\n- **静心与歌单同步升级**：静心停止按钮改为长按关闭、移除「练习」文案、持续锁定单曲循环并升级为潮汐式静心记录；Windows 音乐页歌单新增来源筛选按钮（全部/自建/Plex/Subsonic/本地）。\n- **听书、哔哩与搜索优化**：听书与哔哩哔哩支持加入「我喜欢」并按分类筛选；优化 Audiobookshelf 请求并行与缓存消除卡顿；搜索页调整顺序（音源第二、哔哩哔哩最后）并优化 Plex 曲库封面尺寸；全局将「极音乐」统一为 Subsonic。\n- **设置与 WebDAV 修复**：新增本机个人播放数据只读 API 出口（`127.0.0.1:18765/api/v1/*`）；扩展在线与下载音质选择、支持下载目录选择；发现新版本支持一键下载并拉起安装更新；移除「系统-本地数据」；修复 Windows WebDAV 弱 ETag / MKCOL 403 上传受阻问题。\n- 提供 Windows x64 安装包及免安装 ZIP；完整解压后运行 `Astrona.exe`。",
-      "archive_url": "https://productionresultssa3.blob.core.windows.net/actions-results/e714ebdf-f997-8b26-8217-2a0dcda2e1a3/workflow-job-run-f56e7483-6844-5371-892a-e5948e8bb81b/artifacts/fc19e54fedd5374e1e727df8dbf49a7981ca024ad8c1a3f5e97054da87ebaee1.zip?rscd=attachment%3B+filename%3D%22Astrona-Windows-release-candidate.zip%22&rsct=application%2Fzip&se=2026-12-12T08%3A05%3A40Z&sig=nGfD73oeQnyMsUFkVjQOaitVWauUJZjFHszs5vyJuAM%3D&ske=2026-12-12T09%3A34%3A28Z&skoid=ca7593d4-ee42-46cd-af88-8b886a2f84eb&sks=b&skt=2026-12-12T05%3A34%3A28Z&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skv=2025-11-05&sp=r&spr=https&sr=b&st=2026-12-12T07%3A55%3A35Z&sv=2025-11-05",
+      "archive_url": "https://productionresultssa3.blob.core.windows.net/actions-results/e714ebdf-f997-8b26-8217-2a0dcda2e1a3/workflow-job-run-f56e7483-6844-5371-892a-e5948e8bb81b/artifacts/fc19e54fedd5374e1e727df8dbf49a7981ca024ad8c1a3f5e97054da87ebaee1.zip?rscd=attachment%3B+filename%3D%22Astrona-Windows-release-candidate.zip%22&rsct=application%2Fzip&se=2026-12-12T08%3A17%3A27Z&sig=tnnyWj5Iaa6DR4mqWFw6yEtV1wvR0lka6rdCqfQT0lY%3D&ske=2026-12-12T09%3A42%3A00Z&skoid=ca7593d4-ee42-46cd-af88-8b886a2f84eb&sks=b&skt=2026-12-12T05%3A42%3A00Z&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skv=2025-11-05&sp=r&spr=https&sr=b&st=2026-12-12T08%3A07%3A22Z&sv=2025-11-05",
       "archive_sha256": "3ad6781a6860f49547f7459ee0ca840f06916b9c7647137860d6f50db981978a"
     }
   ]
