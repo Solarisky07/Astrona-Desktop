@@ -12,9 +12,9 @@
 
 | 平台 | 最新版本 | 安装包 | SHA-256（前 16 位） |
 | --- | --- | --- | --- |
-| **Windows (x64)** | **0.4.0** | [Astrona-0.4.0-Setup.exe](../../releases/download/v0.4.0/Astrona-0.4.0-Setup.exe) | `2FF2724D2AF6AAD8` |
-| **Windows (x64) 免安装** | **0.4.0** | [Astrona-0.4.0-win-x64-portable.zip](../../releases/download/v0.4.0/Astrona-0.4.0-win-x64-portable.zip) | `927C579B6A104989` |
-| **Android** | **0.2.0** | [Astrona-0.2.0-android.apk](../../releases/download/android-v0.2.0/Astrona-0.2.0-android.apk) | `7EC8B2C9CA78966A` |
+| **Windows (x64)** | **0.4.1** | [Astrona-0.4.1-Setup.exe](../../releases/download/v0.4.1/Astrona-0.4.1-Setup.exe) | `1EF23D240A1E5316` |
+| **Windows (x64) 免安装** | **0.4.1** | [Astrona-0.4.1-win-x64-portable.zip](../../releases/download/v0.4.1/Astrona-0.4.1-win-x64-portable.zip) | `14D07FEC7FC9C57E` |
+| **Android** | **0.2.1** | [Astrona-0.2.1-android.apk](../../releases/download/android-v0.2.1/Astrona-0.2.1-android.apk) | `AECADB2284634076` |
 
 Windows 免安装版请完整解压 ZIP 后运行 `Astrona.exe`，无需安装。
 
@@ -26,17 +26,17 @@ Windows 免安装版请完整解压 ZIP 后运行 `Astrona.exe`，无需安装�
 ### 校验下载完整性
 
 ```powershell
-# Windows 0.4.0
-Get-FileHash .\Astrona-0.4.0-Setup.exe -Algorithm SHA256
-# 期望值: 2ff2724d2af6aad82139f23c1c371b7e1a35d135a3109b62fcb47decf03d34eb
+# Windows 0.4.1
+Get-FileHash .\Astrona-0.4.1-Setup.exe -Algorithm SHA256
+# 期望值: 1ef23d240a1e531627821f48172d9f86977f19548a83271ca8613772e4a07852
 
-# Windows 0.4.0 免安装 ZIP
-Get-FileHash .\Astrona-0.4.0-win-x64-portable.zip -Algorithm SHA256
-# 期望值: 927c579b6a1049894f7f66ba007ca7b6cd39771ae94370d479c2f6e0b52f8a0b
+# Windows 0.4.1 免安装 ZIP
+Get-FileHash .\Astrona-0.4.1-win-x64-portable.zip -Algorithm SHA256
+# 期望值: 14d07fec7fc9c57e6ab386a351daa22af9cfccbceeaeeeb2139ad3ad126143ea
 
-# Android 0.2.0
-Get-FileHash .\Astrona-0.2.0-android.apk -Algorithm SHA256
-# 期望值: 7ec8b2c9ca78966ac64d995f541ff3d2b05e4b6914dace87fa7f080ca8db2b47
+# Android 0.2.1
+Get-FileHash .\Astrona-0.2.1-android.apk -Algorithm SHA256
+# 期望值: aecadb2284634076f0ef4d56bb514b60b83ba86f74052f4e5ef66d2ad0126444
 ```
 
 ---
@@ -46,7 +46,7 @@ Get-FileHash .\Astrona-0.2.0-android.apk -Algorithm SHA256
 **一个队列，六类音源**
 
 - **Plex**：接自己的媒体服务器，播放私有音乐库里的专辑与无损音频
-- **Subsonic**：兼容标准 Subsonic / OpenSubsonic，含极空间 NAS 的极音乐库
+- **Subsonic**：兼容标准 Subsonic / OpenSubsonic 媒体库服务器
 - **Audiobookshelf**：同步多书库、章节与云端播放进度，当有声书听
 - **哔哩哔哩**：收藏夹、视频、分集视频都可以当音频 / 有声书章节播放，支持扫码登录与 Cookie 导入
 - **LX 音源**：兼容 LX Music v2 自定义源脚本（`.js` / `.json` 合集 / 在线链接 / 粘贴代码）
